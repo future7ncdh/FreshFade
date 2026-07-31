@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fresh Fade Barbershop</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <nav>
+
+    <div class="logo">
+
+        <h2>💈 Fresh Fade</h2>
+
+    </div>
+
+    <button class="menu-btn" onclick="toggleMenu()">
+        ☰
+    </button>
+
+    <ul id="nav-links">
+
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+
+        <li>
+
+            <a href="#booking" class="nav-book">
+                Book Now
+            </a>
+
+        </li>
+
+    </ul>
+
+</nav>
+
+
+   <header id="home">
+
+    <div class="hero-content">
+
+        <p class="eyebrow">WELCOME TO FRESH FADE</p>
+
+        <h1>Where Style Meets Precision</h1>
+
+        <p class="hero-text">
+            Premium haircuts, clean fades, beard trims, and professional grooming.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#booking" class="btn-primary">
+                Book Appointment
+            </a>
+
+            <a href="#services" class="btn-secondary">
+                View Services
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+    <section class="services" id="services">
+
+        <h2>Premium Services</h2>
+
+<p class="section-subtitle">
+    Professional grooming for every style.
+</p>
+
+        <div class="cards">
+
+            <div class="card">
+<img src="images/haircut.jpg" alt="Haircut">                <h3>Haircuts</h3>
+                <p>Modern fades and classic cuts.</p>
+                <h4>$30</h4>
+            </div>
+
+            <div class="card">
+<img src="images/beard.jpg" alt="Beard Trim">                <h3>Beard Trims</h3>
+                <p>Sharp lines and clean shaping.</p>
+                <h4>$20</h4>
+            </div>
+
+            <div class="card">
+                <img src="images/kids.jpg" alt="Kids Cut">
+                <h3>Kids Cuts</h3>
+                <p>Friendly service for all ages.</p>
+                <h4>$25</h4>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="reviews" id="reviews">
+
+        <h2>What Our Customers Say</h2>
+
+        <div class="review-cards">
+
+            <div class="review">
+                <h3>⭐⭐⭐⭐⭐</h3>
+                <p>"Best fade I've ever gotten. The attention to detail is amazing!"</p>
+                <h4>- Marcus</h4>
+            </div>
+
+            <div class="review">
+                <h3>⭐⭐⭐⭐⭐</h3>
+                <p>"Clean shop, friendly barbers, and great service every time."</p>
+                <h4>- James</h4>
+            </div>
+
+            <div class="review">
+                <h3>⭐⭐⭐⭐⭐</h3>
+                <p>"Fresh cuts and a great atmosphere. Definitely coming back."</p>
+                <h4>- David</h4>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+    <section class="gallery" id="gallery">
+
+        <h2>Recent Transformations</h2>
+
+<p class="section-subtitle">
+    Every cut is crafted with precision.
+</p>
+
+        <div class="gallery-grid">
+
+            <img src="images/haircut.jpg" alt="Fresh haircut">
+<img src="images/beard.jpg" alt="Beard style">
+<img src="images/kids.jpg" alt="Kids haircut">
+
+        </div>
+
+    </section>
+
+
+
+
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>📍 Demo Location</p>
+        <p>📞 (555) 555-5555</p>
+        <p>🕒 Mon-Sat: 9AM - 7PM Sunday: Closed</p>
+
+    </section>
+
+
+
+
+    <section class="booking" id="booking">
+
+        <h2>Schedule Your Appointment</h2>
+
+<section class="booking" id="booking">
+
+    <h2>Schedule Your Appointment</h2>
+
+    <p class="section-subtitle">
+        Ready for a fresh look? Reserve your chair today.
+    </p>
+
+    <form>
+
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="email" placeholder="Email Address" required>
+
+        <input type="tel" placeholder="Phone Number" required>
+
+
+        <select required>
+            <option value="">Choose Service</option>
+            <option>Haircut - $30</option>
+            <option>Beard Trim - $20</option>
+            <option>Kids Cut - $25</option>
+        </select>
+
+
+        <label>
+            Preferred Date
+        </label>
+
+        <input type="date" required>
+
+
+        <select required>
+
+            <option value="">Preferred Time</option>
+            <option>9:00 AM</option>
+            <option>10:00 AM</option>
+            <option>11:00 AM</option>
+            <option>12:00 PM</option>
+            <option>1:00 PM</option>
+            <option>2:00 PM</option>
+            <option>3:00 PM</option>
+            <option>4:00 PM</option>
+            <option>5:00 PM</option>
+            <option>6:00 PM</option>
+
+        </select>
+
+
+        <textarea placeholder="Additional Notes"></textarea>
+
+
+        <button type="submit">
+            Request Appointment
+        </button>
+
+    </form>
+
+</section>
+
+
+
+
+    <footer>
+
+        <h2>Fresh Fade Barbershop</h2>
+
+        <p>Premium cuts. Clean style. Great service.</p>
+
+        <div class="socials">
+
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">TikTok</a>
+
+        </div>
+
+       <p class="copyright">
+© 2026 Fresh Fade Barbershop. Website designed by Future7 Digital.
+</p>
+
+    </footer>
+
+
+</body>
+
+</html>

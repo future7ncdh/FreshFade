@@ -1,0 +1,531 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+:root{
+    --gold:#D4AF37;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+
+/* Body */
+
+body{
+    font-family: "Poppins", Arial, sans-serif;
+    color: white;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("images/barber.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* Top navigation */
+
+nav{
+
+    position:fixed;
+
+    top:0;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 8%;
+
+    background:rgba(0,0,0,.45);
+
+    backdrop-filter:blur(12px);
+
+    z-index:1000;
+
+    transition:.3s;
+
+}
+
+
+nav h2{
+    color:gold;
+}
+
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+
+nav a:hover{
+    color:gold;
+}
+
+
+
+/* Main intro */
+
+header{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:0 10%;
+
+}
+.hero-content{
+    max-width:800px;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+header h1{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:82px;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+}
+
+
+header p{
+    font-size:22px;
+    color:#ddd;
+    margin-bottom:30px;
+}
+
+
+
+/* Buttons */
+
+button{
+
+    padding:16px 36px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:var(--gold);
+
+    color:black;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+
+button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 18px 35px rgba(212,175,55,.35);
+
+}
+
+
+
+/* Services */
+
+.services{
+    background:#1b1b1b;
+    padding:100px 10%;
+    text-align:center;
+}
+
+
+.services h2,
+.reviews h2,
+.contact h2,
+.booking h2{
+    font-size:45px;
+    margin-bottom:50px;
+}
+
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+
+.card{
+
+    background:#252525;
+
+    width:320px;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    transition:.35s;
+
+    overflow:hidden;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.35);
+
+}
+
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+
+.card h3,
+.card h4{
+    color:gold;
+}
+
+
+.card p{
+    color:#ccc;
+    line-height:1.6;
+}
+
+
+
+/* Reviews */
+
+.reviews{
+    background:#111;
+    padding:100px 10%;
+    text-align:center;
+}
+
+
+.review-cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+
+.review{
+    background:#2b2b2b;
+    width:300px;
+    padding:30px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+
+.review:hover{
+    transform:translateY(-10px);
+}
+
+
+.review h3{
+    color:gold;
+}
+
+
+.review p{
+    color:#ccc;
+    line-height:1.6;
+}
+
+
+
+/* Contact */
+
+.contact{
+    background:#1b1b1b;
+    padding:100px 10%;
+    text-align:center;
+}
+
+
+.contact p{
+    color:#ccc;
+    font-size:20px;
+    margin:15px;
+}
+
+
+
+/* Booking */
+
+.booking{
+    background:#111;
+    padding:100px 10%;
+    text-align:center;
+}
+
+
+form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+
+input,
+textarea{
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+}
+
+
+textarea{
+    height:150px;
+    resize:none;
+}
+
+
+form button{
+    width:200px;
+    margin:auto;
+}
+
+
+
+/* Phone version */
+
+@media (max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+        padding:18px 8%;
+    }
+
+
+    nav ul{
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
+
+
+    header h1{
+        font-size:45px;
+    }
+
+
+    header p{
+        font-size:18px;
+    }
+
+
+    .services h2,
+    .reviews h2,
+    .contact h2,
+    .booking h2{
+        font-size:35px;
+    }
+
+
+    .card,
+    .review{
+        width:100%;
+        max-width:350px;
+    }
+
+}
+/* Gallery */
+
+.gallery{
+    background:#1b1b1b;
+    padding:100px 10%;
+    text-align:center;
+}
+
+
+.gallery h2{
+    font-size:45px;
+    margin-bottom:50px;
+}
+
+
+.gallery-grid{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+
+.gallery-grid img{
+    width:300px;
+    height:300px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.3s;
+}
+
+
+.gallery-grid img:hover{
+
+    transform:scale(1.08);
+
+}
+/* Footer */
+
+footer{
+
+    background:#090909;
+
+    padding:70px 10%;
+
+    text-align:center;
+
+}
+
+
+footer h2{
+    color:gold;
+    margin-bottom:15px;
+}
+
+
+footer p{
+    color:#ccc;
+}
+
+
+.socials{
+    margin:25px 0;
+}
+
+
+.socials a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    transition:.3s;
+}
+
+
+.socials a:hover{
+    color:gold;
+}
+
+
+.copyright{
+    margin-top:20px;
+    font-size:14px;
+}
+/* Mobile menu button */
+
+.menu-btn{
+    display:none;
+    background:none;
+    color:white;
+    font-size:30px;
+    padding:5px;
+}
+
+
+/* Phone menu */
+
+@media (max-width:768px){
+
+    nav{
+        flex-direction:row;
+        justify-content:space-between;
+    }
+
+
+    .menu-btn{
+        display:block;
+    }
+
+
+    nav ul{
+        display:none;
+        width:100%;
+        text-align:center;
+    }
+
+
+    nav ul.active{
+        display:flex;
+    }
+
+}
+/* Scroll animations */
+
+.animate{
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s ease;
+}
+
+
+.animate.show{
+    opacity:1;
+    transform:translateY(0);
+}
+/* Booking dropdown + date styling */
+
+select,
+input[type="date"]{
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    font-family:"Poppins", Arial, sans-serif;
+}
